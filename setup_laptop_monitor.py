@@ -1,8 +1,8 @@
 from psychopy import monitors
 
-mon = monitors.Monitor('laptop40')
+mon = monitors.Monitor('laptop75')
 mon.setWidth(34.4)
-mon.setDistance(40)
+mon.setDistance(75)
 mon.setSizePix([3840, 2160])
 mon.save()
 

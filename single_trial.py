@@ -69,7 +69,7 @@ message = visual.TextStim(
 )
 
 def show_interval(number, target_present, contrast):
-    message.text = str(number),
+    message.text = str(number)
     message.draw()
     fixation.draw()
     flanker_top.draw()
